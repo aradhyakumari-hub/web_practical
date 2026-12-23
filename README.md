@@ -129,9 +129,9 @@ Open any index.html or registration.html file in your browser (or use the Live S
 
 (Update these details before submitting)
 
-Name: Ankit Kumar Modi
+Name: Aradhya Kumari
 
-ERP- RU-26-01334
+ERP- RU-26-01241
 
 Branch & Semester: BTech CSE Core
 
