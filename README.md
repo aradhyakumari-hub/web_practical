@@ -136,5 +136,5 @@ ERP- RU-26-01241
 Branch & Semester: BTech CSE Core
 
 Email: aradhya.kumari@rungta.org
-Email: Ankit.kumar.modi@rungta.org
+
 
